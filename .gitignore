@@ -1,0 +1,11 @@
+# Temporales de Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporales de editores
+*.tmp
+*.bak
+*~
+.vs/
